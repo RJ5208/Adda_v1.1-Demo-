@@ -1,5 +1,8 @@
 Adda_v1.1 - Demo Version
 
+First step: download the rar file from this link:
+https://drive.google.com/file/d/1_KeiQw2bAN-HSWt9lccdm5tAXg1Osnj8/view?usp=drivesdk
+
 Digital Signature Verification
 
 What is this?
@@ -56,4 +59,5 @@ Requirements
 ---
 
 Thank you for trying Adda!
+
 © 2026 Reza Jabarouti. All rights reserved.
